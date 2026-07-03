@@ -1,0 +1,11 @@
+/* src/app/app.component.css */
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Ocupa al menos toda la altura de la pantalla */
+}
+
+/* Esto empuja el contenido hacia arriba y el footer hacia abajo */
+router-outlet + * {
+  flex: 1;
+}

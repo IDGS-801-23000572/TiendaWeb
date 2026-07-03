@@ -1,0 +1,12 @@
+<div class="contenedor-productos">
+  <div class="banner-productos">
+    <h1>Galería de Productos</h1>
+  </div>
+
+  <app-buscador
+    (buscar)="handleBuscar($event)"
+    (filtrar)="handleFiltrar($event)"
+  ></app-buscador>
+
+  <app-listado-productos [productos]="productos()"></app-listado-productos>
+</div>

@@ -1,0 +1,22 @@
+<div class="buscador-container">
+  <input
+    type="text"
+    placeholder="Buscar producto por nombre..."
+    (input)="onBuscar($event)"
+  />
+
+  <button
+    (click)="onFiltrar(0)"
+    [class.seleccionado]="categoriaSeleccionada() === 0"
+  >
+    Todos
+  </button>
+
+  <button
+    *ngFor="let c of categorias()"
+    (click)="onFiltrar(c.id)"
+    [class.seleccionado]="categoriaSeleccionada() === c.id"
+  >
+    {{ c.nombre }}
+  </button>
+</div>

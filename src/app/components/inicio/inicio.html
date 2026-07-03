@@ -1,0 +1,17 @@
+<div class="contenedor-inicio">
+    <div class="banner">
+        <h1>Bienvenidos a la Tienda de Pompompurin</h1>
+        <p>¡Lo más tierno y exclusivo para ti!</p>
+    </div>
+
+    <div class="productos-destacados">
+        <h2>Productos Destacados</h2>
+        <div class="galeria-inicio">
+            <div class="card" *ngFor="let p of productosDestacados()">
+                <img [src]="p.imagen" [alt]="p.nombre" class="card-imagen" />
+                <h3>{{ p.nombre }}</h3>
+                <p>{{ p.precio | currency }}</p>
+            </div>
+        </div>
+    </div>
+</div>

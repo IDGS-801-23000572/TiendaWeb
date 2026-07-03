@@ -1,0 +1,29 @@
+/* Paleta de colores estilo Pompompurin */
+:root {
+  --color-principal: #FFCA28; /* Amarillo Pompompurin */
+  --color-secundario: #D7CCC8; /* Café claro (boina) */
+  --color-texto: #5D4037;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  color: var(--color-texto);
+  /* Fondo con tu imagen */
+  background: url('/images/pompom.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Estilo para las tarjetas de producto (translucidas para que se vea el fondo) */
+.producto-card {
+  background: rgba(255, 255, 255, 0.85);
+  border: 2px solid var(--color-principal);
+  border-radius: 20px;
+  padding: 15px;
+  transition: transform 0.3s ease;
+}
+
+.producto-card:hover {
+  transform: scale(1.05);
+}/* You can add global styles to this file, and also import other style files */

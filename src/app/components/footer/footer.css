@@ -1,0 +1,12 @@
+footer {
+    background-color: #FFFDE7; /* Igual a la cabecera */
+    border-top: 2px solid #FFCA28;
+    padding: 12px 30px;
+    text-align: center;
+    color: #5D4037;
+    font-size: 1rem;
+}
+
+footer p {
+    margin: 0;
+}

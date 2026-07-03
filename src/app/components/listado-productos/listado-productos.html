@@ -1,0 +1,13 @@
+<div class="galeria" *ngIf="productos().length > 0; else sinResultados">
+  <div *ngFor="let p of productos()" class="producto-card">
+    <img [src]="p.imagen" [alt]="p.nombre" class="producto-imagen" />
+
+    <h3>{{ p.nombre }}</h3>
+    <p>{{ p.descripcion }}</p>
+    <p><strong>Precio:</strong> {{ p.precio | currency }}</p>
+  </div>
+</div>
+
+<ng-template #sinResultados>
+  <p class="sin-resultados">No se encontraron productos.</p>
+</ng-template>
